@@ -1,0 +1,27 @@
+# Core symbolic math
+sympy>=1.12
+
+# Z3 SMT solver
+z3-solver>=4.12
+
+# NLP
+spacy>=3.7
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+
+# Readability / cognitive load
+textstat>=0.7
+
+# Data handling & evaluation
+pandas>=2.0
+numpy>=1.24
+datasets>=2.14        # HuggingFace Datasets (for GSM8K)
+
+# Visualisation
+matplotlib>=3.7
+plotly>=5.17          # optional, used in Streamlit app
+
+# Web app
+streamlit>=1.30
+
+# Testing
+pytest>=7.4
